@@ -24,7 +24,6 @@
   system.stateVersion = "25.05";  
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nix.settings.download-buffer-size = 524288000;
-  services.unbound.enable = true;
   users.users.luna = {
     isNormalUser  = true;
     home  = "/home/luna";
@@ -40,6 +39,11 @@
     #"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINrpvzwd/AcoYyLNTwP8ht6crNoW9dEQph3JB8jSh5ce luna@Lunas-MacBook-Air.local"
     
     ];
+  };
+  services.unbound = {
+    enable = true;
+    resolveLocalQueries = true;
+    enableRootTrustAnchor = true; # true by default, keep enabled for DNSSEC
   };
   services.qemuGuest.enable = true;
   documentation.doc.enable = false;
