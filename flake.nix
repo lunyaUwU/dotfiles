@@ -29,8 +29,6 @@
     };
     starla = {
       url = "github:ananthb/starla";
-
-      inputs.nixpkgs.follows = "nixpkgs";
     }; 
     authentik-nix = {
       url = "github:nix-community/authentik-nix";

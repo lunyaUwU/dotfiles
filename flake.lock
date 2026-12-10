@@ -979,6 +979,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_10": {
+      "locked": {
+        "lastModified": 1770169770,
+        "narHash": "sha256-awR8qIwJxJJiOmcEGgP2KUqYmHG4v/z8XpL9z8FnT1A=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "aa290c9891fa4ebe88f8889e59633d20cc06a5f2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs_2": {
       "locked": {
         "lastModified": 1796087880,
@@ -1176,11 +1192,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796909266,
-        "narHash": "sha256-iNgZsIpPy+rAHYcvkC73kcVk/iqLmdy1jITnpPLjWOg=",
+        "lastModified": 1796911444,
+        "narHash": "sha256-gPUnCsUn60B3BvY3gqRWP761o6lXEx0HEtZwkyRTsGI=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "e1eb40285ffad8ceb53271550dac42661e41cfdb",
+        "rev": "6cd48365486a4c0d7a472bd3d8065ad0ef25e092",
         "type": "github"
       },
       "original": {
@@ -1325,9 +1341,7 @@
         "flake-utils": "flake-utils_8",
         "git-hooks": "git-hooks_2",
         "nix-appimage": "nix-appimage_2",
-        "nixpkgs": [
-          "nixpkgs"
-        ],
+        "nixpkgs": "nixpkgs_10",
         "rust-overlay": "rust-overlay"
       },
       "locked": {
