@@ -30,14 +30,13 @@
     description  = "luna";
     extraGroups  = [ "wheel" "networkmanager" "docker"];
     openssh.authorizedKeys.keys  = [
-    "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIO6EVg57iudQkGGEHcAyat7jrjz7ys4uINudX+4em9VqAAAABHNzaDo= luna@yubikey1"
-    "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAII3OR6G9Q6HZ1PhiYpgqlOcg38M7S9lnfkD30Yj5aPmUAAAABHNzaDo= luna@yubikey2"
     # "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICjendyGMtskVQKga3Q5ms+/9oXYMM9v/jpMl+zn1Vj0 luna@bar"
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKbZj0wcX4CcB1cInFt8i/mqwwqA3Ihn4k/qJvV683rk pixel6"
     #"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHoEAFZOboC+PC30PlXvv68wQM7vqeMTuES0UPcLgk2I luna@twinkpad"
     #"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDZCDFOECOQw378u5+AIgiYhgIybZ188KBnZTeS9vPnk luna@awoo"
     #"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINrpvzwd/AcoYyLNTwP8ht6crNoW9dEQph3JB8jSh5ce luna@Lunas-MacBook-Air.local"
-    
+    "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBBaT1FmJUQp6ui6HXuaywsY1ys2ZTdlC9hVEHrZRxDgeGi3LdHI5fBEmc5eWDaDs8uXN6JsGh0QLlBN7q7dNrJM= YubiKey #15418926 PIV Slot 9a" 
+    "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBERuuOz+L4TxTpKAG5sGZ1b5Qk4QOUoMdKQNQYWknwA5vaPEpy/KtmLEL+TjTpsvrKj8QEt9G4XUabMoj0qi3Lo= YubiKey #24599693 PIV Slot 9a"
     ];
   };
   services.unbound = {
