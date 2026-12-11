@@ -39,6 +39,15 @@
     "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBERuuOz+L4TxTpKAG5sGZ1b5Qk4QOUoMdKQNQYWknwA5vaPEpy/KtmLEL+TjTpsvrKj8QEt9G4XUabMoj0qi3Lo= YubiKey #24599693 PIV Slot 9a"
     ];
   };
+  security.pam.rssh = {
+    enable = true;
+    settings = {
+      auth_key_file = "/etc/ssh/authorized_keys.d/$ruser";
+    };
+  };
+
+  # Enable on specific PAM services via security.pam.services.<name>.rssh
+  security.pam.services.sudo.rssh = true;
   services.unbound = {
     enable = true;
     resolveLocalQueries = true;
